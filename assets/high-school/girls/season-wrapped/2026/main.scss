@@ -2,21 +2,21 @@
 ---
 
 * {
-  --blue-1: rgb(240, 248, 255);
-  --blue-2: rgb(0, 229, 255);
-  --blue-3: rgb(255, 45, 149);
-  --blue-4: rgb(90, 100, 120);
-  --blue-5: rgb(10, 10, 16);
+  --color-1: rgb(240, 248, 255);
+  --color-2: rgb(0, 229, 255);
+  --color-3: rgb(255, 45, 149);
+  --color-4: rgb(90, 100, 120);
+  --color-5: rgb(10, 10, 16);
 
-  --base: var(--blue-1);
-  --base-background: var(--blue-5);
-  --shadow: var(--blue-3);
-  --hr: var(--blue-1);
-  --meter-before: var(--blue-1);
-  --meter-after: var(--blue-3);
-  --rotate-1: var(--blue-1);
-  --rotate-2: var(--blue-2);
-  --rotate-3: var(--blue-3);
+  --base: var(--color-1);
+  --base-background: var(--color-5);
+  --shadow: var(--color-3);
+  --hr: var(--color-1);
+  --meter-before: var(--color-1);
+  --meter-after: var(--color-3);
+  --rotate-1: var(--color-1);
+  --rotate-2: var(--color-2);
+  --rotate-3: var(--color-3);
 }
 
 html, body {
@@ -52,24 +52,24 @@ br.extended {
             user-select: none; /* Non-prefixed version, currently supported by Chrome, Edge, Opera and Firefox */
 }
 
-.blue-1 {
-  color: var(--blue-1);
+.color-1 {
+  color: var(--color-1);
 }
 
-.blue-2 {
-  color: var(--blue-2);
+.color-2 {
+  color: var(--color-2);
 }
 
-.blue-3 {
-  color: var(--blue-3);
+.color-3 {
+  color: var(--color-3);
 }
 
-.blue-4 {
-  color: var(--blue-4);
+.color-4 {
+  color: var(--color-4);
 }
 
-.blue-5 {
-  color: var(--blue-5);
+.color-5 {
+  color: var(--color-5);
 }
 
 .font-sm {
