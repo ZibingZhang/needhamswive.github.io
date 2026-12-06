@@ -298,6 +298,10 @@ defaults:
     values:
       last-season-year: 2026
   - scope:
+      path: high-school/girls/graduates/2027
+    values:
+      last-season-year: 2027
+  - scope:
       path: high-school/boys
     values:
       sidebar:
