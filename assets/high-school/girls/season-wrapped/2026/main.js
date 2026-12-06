@@ -375,10 +375,10 @@ class Splash {
 function setupBackground() {
   const COUNT = 36;
   const MIN_SPEED = 1.5;
-  const SPEED_RANGE = 2.5;
+  const SPEED_RANGE = 1.3;
   const MIN_LENGTH = 8;
   const LENGTH_RANGE = 10;
-  const SPLASH_GROWTH = 0.9;
+  const SPLASH_GROWTH = 1.2;
   const SPLASH_FADE = 0.02;
   const CYAN = { r: 0, g: 229, b: 255 };
   const PINK = { r: 255, g: 45, b: 149 };
