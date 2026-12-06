@@ -9,7 +9,7 @@ layout: single
   const path = searchParams.get("path");
 
   const sourceUrl = `{{ page.source-root }}/${path}`;
-  const mirrorUrl = `https://raw.githubusercontent.com/needhamswive/needhamswive.github.io/master/_mirrors/{{ page.mirror-extn }}/${path}`
+  const mirrorUrl = `https://raw.githubusercontent.com/ZibingZhang/needhamswive.github.io/master/_mirrors/{{ page.mirror-extn }}/${path}`
 
   const request = fetch(mirrorUrl);
 

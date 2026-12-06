@@ -22,7 +22,7 @@ title                    : "Needham Swive"
 # name                     : "Your Name"
 description              : "Needham Swim and Dive"
 url                      : "https://needhamswive.com"
-repository               : "needhamswive/needhamswive.github.io"
+repository               : "ZibingZhang/needhamswive.github.io"
 # teaser                   : # path of fallback teaser image, e.g. "/assets/images/500x300.png"
 logo                     : "/assets/images/rockets.png"
 breadcrumbs              : true
@@ -234,7 +234,7 @@ defaults:
         links:
           - label: "GitHub"
             icon: "fab fa-fw fa-github"
-            url: https://github.com/needhamswive/needhamswive.github.io
+            url: https://github.com/ZibingZhang/needhamswive.github.io
   - scope:
       path: high-school
     values:
@@ -244,7 +244,7 @@ defaults:
         links:
           - label: "GitHub"
             icon: "fab fa-fw fa-github"
-            url: https://github.com/needhamswive/needhamswive.github.io
+            url: https://github.com/ZibingZhang/needhamswive.github.io
             no-tags: girls,boys
           - label: Instagram
             icon: fab fa-fw fa-instagram
@@ -320,7 +320,7 @@ defaults:
         links:
           - label: "GitHub"
             icon: "fab fa-fw fa-github"
-            url: https://github.com/needhamswive/needhamswive.github.io
+            url: https://github.com/ZibingZhang/needhamswive.github.io
   - scope:
       path: high-school/archives/mirrors
     values:
