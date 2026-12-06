@@ -1,0 +1,25 @@
+{
+  "name": "Soha Romano",
+  "grade": 9,
+  "swimmer": true,
+  "practices_attended": 47,
+  "practice_percentage": "94.00%",
+  "individual_swims": 19,
+  "relay_swims": 15,
+  "swim_meets": 11,
+  "swim_points": 17,
+  "swim_categories": [
+    "0.82",
+    "4.90",
+    "2.86",
+    "10.00",
+    "0.00"
+  ],
+  "white_beads": 7,
+  "blue_beads": 5,
+  "gold_beads": 15,
+  "sectionals_qualified": [
+    "100 Backstroke"
+  ],
+  "has_2025_wrapped": false
+}

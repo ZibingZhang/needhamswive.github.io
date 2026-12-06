@@ -1,0 +1,32 @@
+{
+  "name": "Maya Porter",
+  "grade": 10,
+  "swimmer": true,
+  "practices_attended": 57,
+  "practice_percentage": "100.00%",
+  "individual_swims": 27,
+  "relay_swims": 26,
+  "swim_meets": 13,
+  "swim_points": 195.5,
+  "swim_categories": [
+    "0.00",
+    "0.00",
+    "10.00",
+    "8.98",
+    "8.16"
+  ],
+  "white_beads": 7,
+  "blue_beads": 50,
+  "gold_beads": 10,
+  "sectionals_qualified": [
+    "500 Freestyle"
+  ],
+  "states_qualified": [
+    "200 IM",
+    "50 Freestyle",
+    "100 Freestyle",
+    "100 Breaststroke"
+  ],
+  "bsc_all_star": true,
+  "has_2025_wrapped": true
+}

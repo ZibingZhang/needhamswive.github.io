@@ -1,0 +1,36 @@
+{
+  "name": "Aida Huffenus",
+  "grade": 10,
+  "swimmer": true,
+  "diver": true,
+  "practices_attended": 50,
+  "practice_percentage": "98.04%",
+  "individual_swims": 12,
+  "relay_swims": 17,
+  "swim_meets": 12,
+  "swim_points": 7,
+  "swim_categories": [
+    "1.14",
+    "0.91",
+    "10.00",
+    "2.73",
+    "0.00"
+  ],
+  "individual_dives": 64,
+  "dive_meets": 11,
+  "dive_points": 4,
+  "dive_categories": [
+    "7.92",
+    "10.00",
+    "0.00",
+    "5.00",
+    "2.92"
+  ],
+  "white_beads": 7,
+  "blue_beads": 3,
+  "gold_beads": 38,
+  "sectionals_qualified": [
+    "100 Breaststroke"
+  ],
+  "has_2025_wrapped": true
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Samantha Zeylikman",
+  "grade": 10,
+  "swimmer": true,
+  "practices_attended": 56,
+  "practice_percentage": "98.25%",
+  "individual_swims": 25,
+  "relay_swims": 25,
+  "swim_meets": 13,
+  "swim_points": 116.5,
+  "swim_categories": [
+    "0.00",
+    "0.00",
+    "10.00",
+    "8.60",
+    "6.40"
+  ],
+  "white_beads": 7,
+  "blue_beads": 36,
+  "gold_beads": 7,
+  "sectionals_qualified": [
+    "200 IM"
+  ],
+  "states_qualified": [
+    "100 Breaststroke"
+  ],
+  "has_2025_wrapped": true
+}

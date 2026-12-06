@@ -1,0 +1,25 @@
+{
+  "name": "Madeleine Rowe",
+  "grade": 11,
+  "swimmer": true,
+  "practices_attended": 56,
+  "practice_percentage": "98.25%",
+  "individual_swims": 15,
+  "relay_swims": 3,
+  "swim_meets": 10,
+  "swim_points": 27,
+  "swim_categories": [
+    "0.00",
+    "0.00",
+    "0.00",
+    "10.00",
+    "0.00"
+  ],
+  "white_beads": 7,
+  "blue_beads": 5,
+  "gold_beads": 0,
+  "states_qualified": [
+    "500 Freestyle"
+  ],
+  "has_2025_wrapped": true
+}

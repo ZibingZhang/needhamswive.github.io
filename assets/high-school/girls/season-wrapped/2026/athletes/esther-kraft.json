@@ -1,0 +1,22 @@
+{
+  "name": "Esther Kraft",
+  "grade": 10,
+  "swimmer": true,
+  "practices_attended": 39,
+  "practice_percentage": "88.64%",
+  "individual_swims": 18,
+  "relay_swims": 8,
+  "swim_meets": 10,
+  "swim_points": 0.5,
+  "swim_categories": [
+    "0.00",
+    "0.83",
+    "2.67",
+    "10.00",
+    "0.00"
+  ],
+  "white_beads": 7,
+  "blue_beads": 0,
+  "gold_beads": 7,
+  "has_2025_wrapped": true
+}

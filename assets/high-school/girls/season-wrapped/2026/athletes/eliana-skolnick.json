@@ -1,0 +1,27 @@
+{
+  "name": "Eliana Skolnick",
+  "grade": 12,
+  "swimmer": true,
+  "practices_attended": 53,
+  "practice_percentage": "92.98%",
+  "individual_swims": 23,
+  "relay_swims": 19,
+  "swim_meets": 12,
+  "swim_points": 88,
+  "swim_categories": [
+    "0.44",
+    "0.44",
+    "1.44",
+    "10.00",
+    "0.00"
+  ],
+  "white_beads": 7,
+  "blue_beads": 35,
+  "gold_beads": 13,
+  "states_qualified": [
+    "200 Freestyle",
+    "500 Freestyle",
+    "100 Breaststroke"
+  ],
+  "has_2025_wrapped": true
+}

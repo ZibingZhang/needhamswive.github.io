@@ -1,0 +1,28 @@
+{
+  "name": "Carrie Zhang",
+  "grade": 11,
+  "swimmer": true,
+  "practices_attended": 50,
+  "practice_percentage": "98.04%",
+  "individual_swims": 24,
+  "relay_swims": 21,
+  "swim_meets": 12,
+  "swim_points": 62,
+  "swim_categories": [
+    "1.54",
+    "0.00",
+    "4.62",
+    "10.00",
+    "1.85"
+  ],
+  "white_beads": 7,
+  "blue_beads": 27,
+  "gold_beads": 13,
+  "sectionals_qualified": [
+    "200 Freestyle",
+    "200 IM",
+    "500 Freestyle",
+    "100 Breaststroke"
+  ],
+  "has_2025_wrapped": true
+}

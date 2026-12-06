@@ -1,0 +1,22 @@
+{
+  "name": "Aarna Bhatt",
+  "grade": 10,
+  "swimmer": true,
+  "practices_attended": 41,
+  "practice_percentage": "93.18%",
+  "individual_swims": 19,
+  "relay_swims": 18,
+  "swim_meets": 11,
+  "swim_points": 8,
+  "swim_categories": [
+    "1.64",
+    "4.73",
+    "0.00",
+    "10.00",
+    "0.73"
+  ],
+  "white_beads": 7,
+  "blue_beads": 3,
+  "gold_beads": 4,
+  "has_2025_wrapped": true
+}

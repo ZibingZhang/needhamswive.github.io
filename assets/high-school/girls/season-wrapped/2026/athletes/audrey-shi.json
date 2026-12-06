@@ -1,0 +1,29 @@
+{
+  "name": "Audrey Shi",
+  "grade": 10,
+  "swimmer": true,
+  "practices_attended": 56,
+  "practice_percentage": "98.25%",
+  "individual_swims": 26,
+  "relay_swims": 17,
+  "swim_meets": 13,
+  "swim_points": 82,
+  "swim_categories": [
+    "8.33",
+    "10.00",
+    "0.74",
+    "1.11",
+    "2.22"
+  ],
+  "white_beads": 7,
+  "blue_beads": 32,
+  "gold_beads": 19,
+  "sectionals_qualified": [
+    "200 IM"
+  ],
+  "states_qualified": [
+    "100 Butterfly",
+    "100 Backstroke"
+  ],
+  "has_2025_wrapped": true
+}

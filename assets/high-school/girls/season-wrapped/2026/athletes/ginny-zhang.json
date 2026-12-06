@@ -1,0 +1,25 @@
+{
+  "name": "Ginny Zhang",
+  "grade": 9,
+  "swimmer": true,
+  "practices_attended": 50,
+  "practice_percentage": "98.04%",
+  "individual_swims": 22,
+  "relay_swims": 20,
+  "swim_meets": 12,
+  "swim_points": 48.5,
+  "swim_categories": [
+    "2.31",
+    "0.51",
+    "0.00",
+    "10.00",
+    "1.03"
+  ],
+  "white_beads": 7,
+  "blue_beads": 23,
+  "gold_beads": 18,
+  "sectionals_qualified": [
+    "500 Freestyle"
+  ],
+  "has_2025_wrapped": false
+}

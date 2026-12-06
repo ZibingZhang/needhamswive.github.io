@@ -1,0 +1,25 @@
+{
+  "name": "Phoebe Seidel",
+  "grade": 9,
+  "swimmer": true,
+  "practices_attended": 46,
+  "practice_percentage": "90.20%",
+  "individual_swims": 19,
+  "relay_swims": 16,
+  "swim_meets": 11,
+  "swim_points": 28.5,
+  "swim_categories": [
+    "0.00",
+    "1.69",
+    "0.70",
+    "10.00",
+    "0.56"
+  ],
+  "white_beads": 7,
+  "blue_beads": 14,
+  "gold_beads": 13,
+  "sectionals_qualified": [
+    "50 Freestyle"
+  ],
+  "has_2025_wrapped": false
+}

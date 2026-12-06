@@ -1,0 +1,22 @@
+{
+  "name": "Audrey O'Brien",
+  "grade": 10,
+  "swimmer": true,
+  "practices_attended": 40,
+  "practice_percentage": "90.91%",
+  "individual_swims": 18,
+  "relay_swims": 13,
+  "swim_meets": 10,
+  "swim_points": 1,
+  "swim_categories": [
+    "0.93",
+    "1.86",
+    "7.21",
+    "10.00",
+    "0.00"
+  ],
+  "white_beads": 7,
+  "blue_beads": 0,
+  "gold_beads": 2,
+  "has_2025_wrapped": true
+}

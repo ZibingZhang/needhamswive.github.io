@@ -1,0 +1,35 @@
+{
+  "name": "Madeline Vacanti",
+  "grade": 11,
+  "swimmer": true,
+  "practices_attended": 52,
+  "practice_percentage": "91.23%",
+  "individual_swims": 23,
+  "relay_swims": 25,
+  "swim_meets": 12,
+  "swim_points": 200,
+  "swim_categories": [
+    "10.00",
+    "0.95",
+    "0.95",
+    "10.00",
+    "5.71"
+  ],
+  "white_beads": 7,
+  "blue_beads": 48,
+  "gold_beads": 19,
+  "sectionals_qualified": [
+    "100 Breaststroke"
+  ],
+  "states_qualified": [
+    "200 Freestyle",
+    "200 IM",
+    "50 Freestyle",
+    "100 Butterfly",
+    "100 Freestyle",
+    "500 Freestyle",
+    "100 Backstroke"
+  ],
+  "bsc_all_star": true,
+  "has_2025_wrapped": false
+}

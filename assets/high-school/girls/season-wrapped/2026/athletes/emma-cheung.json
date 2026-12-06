@@ -1,0 +1,34 @@
+{
+  "name": "Emma Cheung",
+  "grade": 10,
+  "swimmer": true,
+  "practices_attended": 53,
+  "practice_percentage": "92.98%",
+  "individual_swims": 24,
+  "relay_swims": 24,
+  "swim_meets": 13,
+  "swim_points": 167.5,
+  "swim_categories": [
+    "0.95",
+    "0.95",
+    "0.95",
+    "10.00",
+    "1.43"
+  ],
+  "white_beads": 7,
+  "blue_beads": 48,
+  "gold_beads": 9,
+  "sectionals_qualified": [
+    "100 Backstroke"
+  ],
+  "states_qualified": [
+    "200 Freestyle",
+    "200 IM",
+    "50 Freestyle",
+    "100 Butterfly",
+    "100 Freestyle",
+    "500 Freestyle",
+    "100 Breaststroke"
+  ],
+  "has_2025_wrapped": true
+}

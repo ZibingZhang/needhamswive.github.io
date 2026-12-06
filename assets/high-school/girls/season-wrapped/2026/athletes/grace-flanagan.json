@@ -1,0 +1,36 @@
+{
+  "name": "Grace Flanagan",
+  "grade": 11,
+  "swimmer": true,
+  "diver": true,
+  "practices_attended": 57,
+  "practice_percentage": "100.00%",
+  "individual_swims": 11,
+  "relay_swims": 27,
+  "swim_meets": 13,
+  "swim_points": 76.5,
+  "swim_categories": [
+    "0.00",
+    "0.00",
+    "0.00",
+    "10.00",
+    "0.00"
+  ],
+  "individual_dives": 104,
+  "dive_meets": 13,
+  "dive_points": 67,
+  "dive_categories": [
+    "7.60",
+    "8.00",
+    "7.20",
+    "8.40",
+    "10.00"
+  ],
+  "white_beads": 7,
+  "blue_beads": 37,
+  "gold_beads": 26,
+  "sectionals_qualified": [
+    "50 Freestyle"
+  ],
+  "has_2025_wrapped": true
+}

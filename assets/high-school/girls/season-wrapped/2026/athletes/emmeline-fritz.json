@@ -1,0 +1,22 @@
+{
+  "name": "Emmeline Fritz",
+  "grade": 12,
+  "swimmer": true,
+  "practices_attended": 50,
+  "practice_percentage": "100.00%",
+  "individual_swims": 21,
+  "relay_swims": 20,
+  "swim_meets": 11,
+  "swim_points": 41.5,
+  "swim_categories": [
+    "0.00",
+    "1.76",
+    "0.47",
+    "10.00",
+    "0.00"
+  ],
+  "white_beads": 7,
+  "blue_beads": 14,
+  "gold_beads": 3,
+  "has_2025_wrapped": true
+}

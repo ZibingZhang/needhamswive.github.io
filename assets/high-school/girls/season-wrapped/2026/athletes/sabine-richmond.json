@@ -1,0 +1,22 @@
+{
+  "name": "Sabine Richmond",
+  "grade": 10,
+  "swimmer": true,
+  "practices_attended": 37,
+  "practice_percentage": "84.09%",
+  "individual_swims": 19,
+  "relay_swims": 13,
+  "swim_meets": 11,
+  "swim_points": 6.5,
+  "swim_categories": [
+    "1.48",
+    "1.48",
+    "3.70",
+    "10.00",
+    "0.00"
+  ],
+  "white_beads": 7,
+  "blue_beads": 1,
+  "gold_beads": 13,
+  "has_2025_wrapped": true
+}

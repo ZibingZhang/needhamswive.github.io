@@ -1,0 +1,22 @@
+{
+  "name": "Lara Bobocea",
+  "grade": 12,
+  "swimmer": true,
+  "practices_attended": 37,
+  "practice_percentage": "84.09%",
+  "individual_swims": 17,
+  "relay_swims": 15,
+  "swim_meets": 10,
+  "swim_points": 5.5,
+  "swim_categories": [
+    "6.39",
+    "3.33",
+    "2.22",
+    "10.00",
+    "1.11"
+  ],
+  "white_beads": 7,
+  "blue_beads": 3,
+  "gold_beads": 1,
+  "has_2025_wrapped": true
+}

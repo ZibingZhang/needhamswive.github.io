@@ -1,0 +1,36 @@
+{
+  "name": "Sophia Belenkiy",
+  "grade": 12,
+  "swimmer": true,
+  "diver": true,
+  "practices_attended": 41,
+  "practice_percentage": "80.39%",
+  "individual_swims": 13,
+  "relay_swims": 19,
+  "swim_meets": 12,
+  "swim_points": 44.5,
+  "swim_categories": [
+    "3.47",
+    "0.00",
+    "1.02",
+    "10.00",
+    "0.00"
+  ],
+  "individual_dives": 60,
+  "dive_meets": 10,
+  "dive_points": 32,
+  "dive_categories": [
+    "7.06",
+    "8.24",
+    "3.53",
+    "10.00",
+    "5.88"
+  ],
+  "white_beads": 7,
+  "blue_beads": 20,
+  "gold_beads": 28,
+  "sectionals_qualified": [
+    "50 Freestyle"
+  ],
+  "has_2025_wrapped": true
+}

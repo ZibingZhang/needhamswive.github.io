@@ -1,0 +1,26 @@
+{
+  "name": "Tessa Jones",
+  "grade": 12,
+  "swimmer": true,
+  "practices_attended": 53,
+  "practice_percentage": "92.98%",
+  "individual_swims": 19,
+  "relay_swims": 20,
+  "swim_meets": 12,
+  "swim_points": 42.5,
+  "swim_categories": [
+    "0.00",
+    "1.03",
+    "0.00",
+    "10.00",
+    "0.00"
+  ],
+  "white_beads": 7,
+  "blue_beads": 22,
+  "gold_beads": 2,
+  "sectionals_qualified": [
+    "50 Freestyle",
+    "100 Freestyle"
+  ],
+  "has_2025_wrapped": true
+}

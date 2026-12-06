@@ -1,0 +1,33 @@
+{
+  "name": "Bryden Tobin",
+  "grade": 11,
+  "swimmer": true,
+  "diver": true,
+  "practices_attended": 36,
+  "practice_percentage": "81.82%",
+  "individual_swims": 6,
+  "relay_swims": 5,
+  "swim_meets": 6,
+  "swim_points": 0,
+  "swim_categories": [
+    "0.00",
+    "0.00",
+    "8.12",
+    "10.00",
+    "0.00"
+  ],
+  "individual_dives": 15,
+  "dive_meets": 3,
+  "dive_points": 0,
+  "dive_categories": [
+    "6.67",
+    "10.00",
+    "0.00",
+    "1.67",
+    "6.67"
+  ],
+  "white_beads": 7,
+  "blue_beads": 0,
+  "gold_beads": 3,
+  "has_2025_wrapped": true
+}

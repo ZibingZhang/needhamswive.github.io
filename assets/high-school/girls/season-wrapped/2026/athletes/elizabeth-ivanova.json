@@ -1,0 +1,25 @@
+{
+  "name": "Elizabeth Ivanova",
+  "grade": 10,
+  "swimmer": true,
+  "practices_attended": 55,
+  "practice_percentage": "96.49%",
+  "individual_swims": 24,
+  "relay_swims": 21,
+  "swim_meets": 13,
+  "swim_points": 53.5,
+  "swim_categories": [
+    "4.81",
+    "10.00",
+    "0.00",
+    "6.92",
+    "0.77"
+  ],
+  "white_beads": 7,
+  "blue_beads": 21,
+  "gold_beads": 16,
+  "states_qualified": [
+    "100 Backstroke"
+  ],
+  "has_2025_wrapped": true
+}
