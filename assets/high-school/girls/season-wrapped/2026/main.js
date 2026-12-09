@@ -207,7 +207,7 @@ function processAthlete(athlete) {
     removeSlide("superlative");
   }
 
-  if (!athlete.swimmer_of_the_week) {
+  if (!athlete.rocket_of_the_week) {
     removeSlide("swimmer-of-the-week");
   }
 
